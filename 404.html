@@ -2,16 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark light">
   <title>Page not found — DestroCorp</title>
+  <meta name="description" content="The page you requested does not exist on destrocorp.com. Use the links here to reach the studio, AuditScan, or the policy pages.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#12130f">
-  <link rel="icon" type="image/png" href="assets/img/new-img.png">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="DestroCorp">
+  <meta property="og:title" content="Page not found — DestroCorp">
+  <meta property="og:description" content="That page does not exist. Use the links to reach the studio, AuditScan or the policies.">
+  <meta property="og:url" content="https://destrocorp.com/404.html">
+  <link rel="icon" type="image/png" href="/assets/img/new-img.png">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/manifest.webmanifest">
   <script>if(localStorage.getItem('dc-theme')!=='light')document.documentElement.classList.add('dark');</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261202f">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261202f">
 </head>
-<body>
+<body class="site">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav" role="navigation" aria-label="Primary">
     <a class="brandmark" href="/">
@@ -30,11 +38,85 @@
     </nav>
   </div>
 </header>
-<main><div class="wrap prose" style="padding:60px 22px">
-  <h1 class="page-title">404 — that page doesn't exist</h1>
-  <p>The link may be old or mistyped. Try the <a href="/">homepage</a>, <a href="/#services">services</a>, or <a href="contact.html">contact page</a>.</p>
-  <p><a class="btn" href="/">Back to home</a></p>
+<main id="main"><div class="wrap" style="padding-top:42px;padding-bottom:42px">
+  <p class="crumb"><a href="/">Home</a> › Page not found</p>
+  <h1 class="page-title">Page not found</h1>
+  <p class="page-lede">The address may be mistyped, or the page may have moved. Nothing is broken on your side. Use one of the links below to pick up where you were going, or send us a note through the contact form and we will point you to the right place.</p>
+
+  <div class="grid cols3" style="margin-top:28px">
+    <article class="card">
+      <h3>Studio</h3>
+      <ul class="meta-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#work">Selected work</a></li>
+        <li><a href="/about.html">About DestroCorp</a></li>
+        <li><a href="/contact.html">Contact us</a></li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>AuditScan</h3>
+      <ul class="meta-list">
+        <li><a href="/brands/auditscan.html">AuditScan overview</a></li>
+        <li><a href="/brands/auditscan.html#sample-title">Public samples</a></li>
+        <li><a href="https://auditscan.sh" rel="noopener">auditscan.sh</a></li>
+        <li><a href="https://auditscan.sh/docs.html" rel="noopener">Documentation</a></li>
+        <li><a href="/contact.html">Ask about team use</a></li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>Policies</h3>
+      <ul class="meta-list">
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="/refunds.html">Refund &amp; Cancellation</a></li>
+        <li><a href="/cookies.html">Cookie Policy</a></li>
+        <li><a href="/security.html">Security</a></li>
+        <li><a href="/accessibility.html">Accessibility</a></li>
+      </ul>
+    </article>
+  </div>
+
+  <p style="margin-top:28px"><a class="btn" href="/">Back to home</a> <a class="btn btn-ghost" href="/contact.html">Contact the studio</a></p>
 </div></main>
-<script src="assets/js/main.js?v=20261202-final" defer></script>
+<footer class="footer site" role="contentinfo">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand-logo" href="/" aria-label="DestroCorp home">
+          <img class="logo-dark" src="/assets/img/new-img.png" alt="DestroCorp" width="190" height="38" loading="lazy">
+          <img class="logo-light" src="/assets/img/logo.svg" alt="DestroCorp" width="190" height="38" loading="lazy" aria-hidden="true">
+        </a>
+        <p>Product engineering and security studio. We build web software and audit the code behind it.</p>
+      </div>
+      <div><h4>Studio</h4><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/security.html">Security</a></li><li><a href="/accessibility.html">Accessibility</a></li></ul></div>
+      <div><h4>Work</h4><ul><li><a href="/#services">Services</a></li><li><a href="/#work">Selected work</a></li><li><a href="/brands/auditscan.html">AuditScan</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms &amp; Conditions</a></li><li><a href="/refunds.html">Refund &amp; Cancellation</a></li><li><a href="/cookies.html">Cookie Policy</a></li><li><a href="#" data-open-consent>Cookie settings</a></li><li><a href="/contact.html#dsr">Exercise data rights</a></li></ul></div>
+    </div>
+    <div class="foot-base"><div class="wrap">
+      <p>© <span data-year>2026</span> DestroCorp. All rights reserved.</p>
+      <nav aria-label="Legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><a href="/contact.html">Contact</a></nav>
+    </div></div>
+  </div>
+</footer>
+<div id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="consent-card">
+    <h2>Cookie preferences</h2>
+    <p>This site stores your theme choice and consent decision on your device. Optional analytics stay off unless you opt in. No ads and no cross-site tracking. <a href="/cookies.html">Cookie Policy</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <p id="c-dnt" hidden><strong>Do-Not-Track or Global Privacy Control detected</strong> - analytics and marketing stay off.</p>
+    <div class="consent-row">
+      <label><input type="checkbox" checked disabled> Necessary</label>
+      <label><input type="checkbox" id="c-pref"> Preferences</label>
+      <label><input type="checkbox" id="c-an"> Analytics (opt-in)</label>
+      <label><input type="checkbox" id="c-mkt" disabled> Marketing (not used)</label>
+    </div>
+    <div class="consent-row" style="margin-top:12px">
+      <button class="btn btn-sm" id="c-accept" type="button">Accept selected</button>
+      <button class="btn btn-sm btn-ghost" id="c-save" type="button">Save choice</button>
+      <button class="link-btn" id="c-reject" type="button">Reject all</button>
+    </div>
+  </div>
+</div>
+<script src="/assets/js/main.js?v=20261202-final" defer></script>
 </body>
 </html>

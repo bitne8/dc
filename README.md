@@ -20,7 +20,7 @@ website/
 4. Verify: https, HSTS, no mixed content, 404 returns 404 status.
 
 ## Theme
-- Warm paper-and-copper light theme with an ink-and-brass dark theme; preference is stored locally.
+- Cool paper light theme with deep marine ink, teal and coral accents; dark theme by default, stored locally.
 
 ## Caddy snippet (add to existing Caddyfile)
 destrocorp.com, www.destrocorp.com {

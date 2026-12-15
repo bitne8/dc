@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark light">
   <title>Privacy Policy — DestroCorp</title>
-  <meta name="description" content="DestroCorp Privacy Policy: what we collect, retention periods, and your data rights under DPDP Act 2023, GDPR, CCPA and more.">
+  <meta name="description" content="DestroCorp Privacy Policy: what we collect, why, how long we keep it, how optional AI features work, and how to exercise your data rights.">
   <link rel="canonical" href="https://destrocorp.com/privacy.html">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#12130f">
@@ -21,11 +21,11 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Privacy Policy — DestroCorp">
   <meta name="twitter:description" content="What we collect, retention periods, and your data rights.">
-  <link rel="icon" type="image/png" href="assets/img/new-img.png">
-  <link rel="apple-touch-icon" href="assets/img/logo-512.png">
-  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="/assets/img/new-img.png">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/manifest.webmanifest">
   <script>if(localStorage.getItem('dc-theme')!=='light')document.documentElement.classList.add('dark');</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261202f">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,80 +50,129 @@
 <main id="main"><div class="wrap prose">
   <p class="crumb"><a href="/">Home</a> › Privacy Policy</p>
   <h1 class="page-title">Privacy Policy</h1>
-  <p class="updated">Last updated: 24 September 2026 · Controller: DestroCorp, India · Contact and grievance: <a href="contact.html">contact form</a></p>
-  <div class="notice"><strong>Short version:</strong> we collect the minimum needed to run DestroCorp and AuditScan. No ads, no data selling, no cross-site trackers on this site. Payments are handled by our payment processor - we never see or store your card/UPI credentials. You can access, correct, erase or port your data through the <a href="contact.html">contact form</a>.</div>
+  <p class="updated">Last updated: 15 December 2026 · Controller: DestroCorp, India · Contact and grievance: <a href="/contact.html">contact form</a></p>
+  <div class="notice"><strong>Summary:</strong> we collect the minimum needed to run DestroCorp and AuditScan. We do not sell personal data, run advertising or place cross-site trackers on this site. Payments are processed by Razorpay; we never receive or store your card or UPI credentials. You can access, correct, erase or export your data through the <a href="/contact.html">contact form</a>.</div>
 
   <h2>1. Who we are</h2>
-  <p>This website and <strong>AuditScan</strong> (auditscan.sh, including its app. and triage subdomains) are operated by <strong>DESTROCORP</strong>, a remote-first studio registered in India.</p>
+  <p>This website and <strong>AuditScan</strong> (auditscan.sh, including its app.auditscan.sh and triage.auditscan.sh subdomains) are operated by <strong>DestroCorp</strong>, a remote-first product engineering and security studio based in India. For the purposes of the DPDP Act 2023, GDPR and similar laws, DestroCorp is the controller of the personal data described here. AuditScan has its own account system, but the policies on this site apply to both.</p>
 
   <h2>2. Data we collect</h2>
   <h3>2.1 Account data</h3>
-  <ul><li>Name, email address, phone number (where provided), password hash (never plaintext).</li><li>Support correspondence.</li></ul>
-  <h3>2.2 Product data</h3>
   <ul>
-    <li><strong>AuditScan:</strong> repository file names, scan results and triage state. Source code you point at is analysed, never executed; hosted-scan copies are deleted after the report is generated unless you save the project.</li>
+    <li>Name, email address and, where you provide it, a phone number.</li>
+    <li>Password hash (we never store your plaintext password) and account settings.</li>
+    <li>Support and grievance correspondence you send us.</li>
+  </ul>
+  <h3>2.2 Project and scan data</h3>
+  <ul>
+    <li><strong>AuditScan reports:</strong> repository name, file names, scan metadata, findings, coverage records and triage state.</li>
+    <li><strong>Source excerpts:</strong> a report pushed from the CLI normally includes a bounded set of finding-linked source excerpts for fix context. You can omit these with <code>--no-fix-context</code>.</li>
+    <li><strong>Hosted scans:</strong> a repository connected to the hosted dashboard is cloned into a read-only server cache so it can be rescanned and fixed. The clone is removed when it is no longer shared and no scan is using it; an unreferenced clone is swept later. Your own source folder is never modified or deleted.</li>
+    <li><strong>Local CLI scans:</strong> source on your machine stays on your machine unless you choose to push a report or connect a repository.</li>
   </ul>
   <h3>2.3 Payment metadata</h3>
-  <p>Processed by <strong>our payment processor</strong>. We receive payment ID, amount, status and settlement reference. <strong>We do not collect, transmit or store card numbers, UPI PINs or net-banking credentials.</strong></p>
-  <h3>2.4 Technical data</h3>
-  <ul><li>IP address, device/browser type, pages visited, timestamps — used for security, fraud prevention and aggregated reliability metrics.</li><li>Hosting region: secure cloud infrastructure.</li></ul>
-
-  <h2>3. Legal bases</h2>
+  <p>Payments are processed by <strong>Razorpay</strong>. We receive and store payment IDs, order IDs, amount, currency, status, settlement references and invoices. <strong>We do not collect, transmit or store card numbers, UPI PINs or net-banking credentials.</strong></p>
+  <h3>2.4 Contact and form data</h3>
+  <p>Our contact form is hosted by Google Forms. When you open it you leave this site, and Google's terms and privacy policy apply to what you enter. We receive the form responses you submit so we can answer your request.</p>
+  <h3>2.5 Technical and log data</h3>
   <ul>
-    <li><strong>India (DPDP Act 2023):</strong> your consent (signup checkbox, cookie banner) and legitimate use for service delivery.</li>
-    <li><strong>EU/UK GDPR:</strong> consent (Art. 6(1)(a)), contract (Art. 6(1)(b)) and legitimate interests in security/fraud prevention (Art. 6(1)(f)).</li>
-    <li><strong>Other regions:</strong> consent and contract equivalents under CCPA/CPRA (California), LGPD (Brazil), PIPEDA (Canada) and the Australian Privacy Act.</li>
+    <li>IP address, device and browser type, pages requested, status codes and timestamps, used for security, abuse prevention, debugging and aggregated reliability metrics.</li>
+    <li>Scan jobs, queue state and error codes needed to run scans and document service reliability. Our logs are configured not to contain source code, secrets, request bodies or payment credentials.</li>
+    <li>Hosting is provided by cloud infrastructure providers acting as our processors.</li>
   </ul>
-  <p>You may withdraw consent anytime via <a href="#" data-open-consent>Cookie settings</a> or through the <a href="contact.html">contact form</a>. Withdrawal does not affect prior lawful processing.</p>
+  <h3>2.6 Cookies and local storage</h3>
+  <p>This site stores your theme choice and consent decision on your device. Details and actual storage keys are in the <a href="/cookies.html">Cookie Policy</a>.</p>
 
-  <h2>4. Purposes</h2>
-  <p>Provide and improve the services · process payments and refunds · prevent fraud and abuse · provide support · comply with legal obligations (IT Act 2000, IT Rules 2021, tax record-keeping). We do not use your data for third-party advertising.</p>
+  <h2>3. Optional AI features</h2>
+  <p>AI features in AuditScan are <strong>off by default</strong>. When the operator enables a configured provider and you choose to use explain or draft-fix features, the request sends finding evidence and may also send selected source excerpts to that provider. Those excerpts can contain secrets, so do not use these features on code you are not willing to share with the provider. The supported provider categories are OpenAI-compatible hosted models (currently OpenRouter or Google Gemini through the operator's configuration). AI output never decides pass/fail, never writes to your sources and is kept out of the deterministic analysis path. If you do not use AI features, no data is sent to those providers.</p>
 
-  <h2>5. Retention</h2>
-  <div class="table-wrap"><table><tr><th>Data</th><th>Retention</th></tr>
-  <tr><td>Account data</td><td>Until you delete your account, then 30 days for safety backups</td></tr>
-  <tr><td>AuditScan reports you save</td><td>Until you delete them</td></tr>
-  <tr><td>Payment/invoice records</td><td>8 years (Indian tax law requirement)</td></tr>
-  <tr><td>Security logs</td><td>12 months, then aggregated or deleted</td></tr></table></div>
-
-  <h2>6. Sharing</h2>
+  <h2>4. Legal bases</h2>
   <ul>
-    <li><strong>our payment processor</strong> (payment processing) — payment metadata only.</li>
-    <li><strong>Cloud/hosting providers</strong> (secure cloud infrastructure) — infrastructure only, under data-processing terms.</li>
-    <li><strong>Google</strong> (contact-form responses, only if you use our <a href="https://forms.gle/A5ELMMrSGKV3499J6" rel="noopener">Google-hosted contact form</a>) — form entries only, stored under Google's terms.</li>
-    <li><strong>Authorities</strong> — only when required by Indian law with valid process, and we disclose the minimum necessary.</li>
+    <li><strong>India (DPDP Act 2023):</strong> your consent (for example, at signup or through the cookie banner) and the purposes for which you provide data when using the service.</li>
+    <li><strong>EU and UK GDPR:</strong> performance of a contract (Art. 6(1)(b)), consent (Art. 6(1)(a)) and legitimate interests in service security, fraud prevention and reliability (Art. 6(1)(f)).</li>
+    <li><strong>Other regions:</strong> consent and contract equivalents under the CCPA/CPRA (California), LGPD (Brazil), PIPEDA (Canada) and the Australian Privacy Act.</li>
   </ul>
-  <p>We do not sell personal data. We do not share data with advertisers or data brokers. International transfers (if any) use contractual safeguards plus encryption in transit and at rest.</p>
+  <p>You may withdraw consent at any time through the <a href="#" data-open-consent>cookie settings</a> or the <a href="/contact.html">contact form</a>. Withdrawal does not affect processing that was lawful before it.</p>
 
-  <h2>7. Your rights (all countries)</h2>
-  <p>Access · correction · erasure · portability (machine-readable export) · consent withdrawal · grievance redressal · nomination (India DPDP Act). California residents: right to know, delete and non-discrimination; we do not sell/share personal information as defined by CCPA/CPRA. To exercise any right, use the <a href="contact.html#dsr">contact form</a>. We acknowledge within 24 hours and resolve within 15 days.</p>
+  <h2>5. Purposes</h2>
+  <p>We use personal data to provide and secure the services, process payments and refunds, prevent fraud and abuse, answer support requests, handle grievances, maintain backups, and meet legal, tax and accounting obligations under Indian law (including the IT Act 2000, IT Rules 2021 and tax record-keeping). We do not use your data for third-party advertising or sell it to data brokers.</p>
 
-  <h2>8. Children</h2>
-  <p>Our services are for users <strong>18+</strong>. We do not knowingly collect data from children. If you believe a child has registered, contact us and we will delete the account promptly.</p>
+  <h2>6. Retention</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Data</th><th>Retention</th></tr>
+    <tr><td>Account data</td><td>Until you delete your account. Access stops when deletion is scheduled; owned workspace rows are purged after a 7-day grace period. Encrypted backups follow the same retention cycle and are overwritten as they rotate.</td></tr>
+    <tr><td>AuditScan project records and reports</td><td>Until you delete the project or account. Deleting a project removes AuditScan metadata for it and does not change files in your own source folder.</td></tr>
+    <tr><td>Hosted read-only clones</td><td>While needed for rescans and fixes. A clone is deleted when it is no longer shared and no scan is using it; unreferenced clones are swept later.</td></tr>
+    <tr><td>Contact form responses</td><td>As long as needed to handle your request and keep a record of the outcome; Google Forms also stores submissions under Google's terms.</td></tr>
+    <tr><td>Payment and invoice records</td><td>8 years, as required by Indian tax and accounting rules. These records survive account deletion.</td></tr>
+    <tr><td>Security and operational logs</td><td>12 months, then deleted or aggregated into metrics that no longer identify you.</td></tr>
+  </table></div>
 
-  <h2>9. Security</h2>
-  <p>Encryption in transit (TLS), least-privilege access, secrets never in code, nightly database backups. See <a href="security.html">Security</a>. No system is perfect — report suspected breaches through the <a href="contact.html">contact form</a> and we will notify affected users and authorities as required by law.</p>
+  <h2>7. Sharing</h2>
+  <ul>
+    <li><strong>Razorpay</strong> (payment processing) - receives payment metadata and the details needed to process your payment and refunds.</li>
+    <li><strong>Cloud and hosting providers</strong> (infrastructure, storage and backups) - process data under data-processing terms and only as needed to run the services.</li>
+    <li><strong>Google</strong> (contact form) - receives the responses you submit through the contact form, stored under Google's terms.</li>
+    <li><strong>Email delivery providers</strong> - process email addresses and message content to send verification, receipt, security and support messages.</li>
+    <li><strong>AI providers</strong> (only if the feature is enabled and you invoke it) - receive the finding evidence and excerpts described in Section 3.</li>
+    <li><strong>Authorities</strong> - only when required by valid legal process or Indian law, and we disclose the minimum necessary.</li>
+  </ul>
+  <p>We do not sell personal data and do not share it for cross-context behavioral advertising. Where a processor handles data outside India, we rely on contractual protections and standard safeguards required by applicable law. Data is encrypted in transit, and stored data is protected at rest on the hosting platform.</p>
 
-  <h2>10. Cookies</h2>
-  <p>Details in the <a href="cookies.html">Cookie Policy</a>. In short: strictly-necessary first-party consent storage only, unless you opt into analytics. Do-Not-Track and Global Privacy Control signals are honoured.</p>
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live, you may have the right to obtain a copy of your data, correct inaccurate data, request erasure, receive a machine-readable export (portability), withdraw consent, object to or restrict certain processing, nominate a person to exercise your rights in India, and lodge a grievance with us or your data-protection authority. California residents have the right to know, delete, correct and be free from discrimination; we do not sell or share personal information as those terms are defined by the CCPA/CPRA.</p>
+  <p>To exercise any right, use the <a href="/contact.html#dsr">contact form</a> and mark it <em>Data rights</em>. We may ask for reasonable verification that you control the account. We acknowledge requests within 24 hours and complete them within 15 days. There is no charge for a reasonable request.</p>
 
-  <h2>11. Changes</h2>
-  <p>We will post changes here with a new “Last updated” date and, for material changes, notify account holders by email at least 7 days in advance.</p>
+  <h2>9. Children</h2>
+  <p>Our services are intended for people aged <strong>18 or older</strong>. We do not knowingly collect personal data from children. If you believe a child has registered, tell us through the <a href="/contact.html">contact form</a> and we will delete the account promptly.</p>
+
+  <h2>10. Security</h2>
+  <p>We use TLS in transit, least-privilege access, secret management outside code, and nightly backups. Details are on the <a href="/security.html">Security page</a>. No system is perfect. If you suspect a breach or vulnerability, report it through the <a href="/contact.html">contact form</a>; we will investigate, notify affected users and authorities where required by law, and explain what happened.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We post updates here with a new "Last updated" date. For material changes, we notify account holders by email at least 7 days before the effective date where we can contact them.</p>
 
   <h2>12. Grievance Officer (IT Rules 2021)</h2>
-  <p>Role: Grievance Officer, DestroCorp · Contact: <strong><a href="contact.html">contact form</a></strong>. Acknowledgement in 24 hours, resolution in 15 days. Nodal contact for law enforcement as per the IT Rules.</p>
+  <p>Role: Grievance Officer, DestroCorp. Contact: the <a href="/contact.html">contact form</a> with the subject marked <em>Grievance</em>. We acknowledge within 24 hours and resolve within 15 days. This is also the route for law-enforcement requests under the IT Rules.</p>
 </div></main>
-<footer class="site" role="contentinfo"><div class="wrap foot-grid">
-  <div class="foot-brand">
-    <a href="/" aria-label="DestroCorp home"><img src="assets/img/new-img.png" alt="DestroCorp" width="160" height="34" loading="lazy"></a>
-    <p>DestroCorp builds AuditScan and other focused software products.</p>
+<footer class="footer site" role="contentinfo">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand-logo" href="/" aria-label="DestroCorp home">
+          <img class="logo-dark" src="/assets/img/new-img.png" alt="DestroCorp" width="190" height="38" loading="lazy">
+          <img class="logo-light" src="/assets/img/logo.svg" alt="DestroCorp" width="190" height="38" loading="lazy" aria-hidden="true">
+        </a>
+        <p>Product engineering and security studio. We build web software and audit the code behind it.</p>
+      </div>
+      <div><h4>Studio</h4><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/security.html">Security</a></li><li><a href="/accessibility.html">Accessibility</a></li></ul></div>
+      <div><h4>Work</h4><ul><li><a href="/#services">Services</a></li><li><a href="/#work">Selected work</a></li><li><a href="/brands/auditscan.html">AuditScan</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/privacy.html" aria-current="page">Privacy Policy</a></li><li><a href="/terms.html">Terms &amp; Conditions</a></li><li><a href="/refunds.html">Refund &amp; Cancellation</a></li><li><a href="/cookies.html">Cookie Policy</a></li><li><a href="#" data-open-consent>Cookie settings</a></li><li><a href="/contact.html#dsr">Exercise data rights</a></li></ul></div>
+    </div>
+    <div class="foot-base"><div class="wrap">
+      <p>© <span data-year>2026</span> DestroCorp. All rights reserved.</p>
+      <nav aria-label="Legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><a href="/contact.html">Contact</a></nav>
+    </div></div>
   </div>
-  <div><h4>Studio</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="security.html">Security</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
-  <div><h4>Work</h4><ul><li><a href="/#services">Services</a></li><li><a href="/#work">Selected work</a></li><li><a href="brands/auditscan.html">AuditScan</a></li></ul></div>
-  <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="refunds.html">Refund &amp; Cancellation</a></li><li><a href="cookies.html">Cookie Policy</a></li><li><a href="#" data-open-consent>Cookie settings</a></li><li><a href="contact.html#dsr">Exercise data rights</a></li></ul></div>
-
-</div><div class="foot-base"><div class="wrap"><p>© <span data-year>2026</span> DestroCorp. All rights reserved.</p><nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><a href="contact.html">Contact</a></nav></div></div></footer>
-<div id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="consent-card"><h2>Your privacy, your call</h2><p>Essential-only by default. <a href="cookies.html">Cookie Policy</a></p><p id="c-dnt" hidden><strong>DNT/GPC detected</strong> — optional categories stay off.</p><div class="consent-row"><label><input type="checkbox" checked disabled> Necessary</label><label><input type="checkbox" id="c-pref"> Preferences</label><label><input type="checkbox" id="c-an"> Analytics</label><label><input type="checkbox" id="c-mkt" disabled> Marketing (never used)</label></div><div class="consent-row" style="margin-top:12px"><button class="btn btn-sm" id="c-accept" type="button">Accept selected</button><button class="btn btn-sm btn-ghost" id="c-save" type="button">Save choice</button><button class="link-btn" id="c-reject" type="button">Reject all</button></div></div></div>
-<script src="assets/js/main.js?v=20261202-final" defer></script>
+</footer>
+<div id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="consent-card">
+    <h2>Cookie preferences</h2>
+    <p>This site stores your theme choice and consent decision on your device. Optional analytics stay off unless you opt in. No ads and no cross-site tracking. <a href="/cookies.html">Cookie Policy</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <p id="c-dnt" hidden><strong>Do-Not-Track or Global Privacy Control detected</strong> - analytics and marketing stay off.</p>
+    <div class="consent-row">
+      <label><input type="checkbox" checked disabled> Necessary</label>
+      <label><input type="checkbox" id="c-pref"> Preferences</label>
+      <label><input type="checkbox" id="c-an"> Analytics (opt-in)</label>
+      <label><input type="checkbox" id="c-mkt" disabled> Marketing (not used)</label>
+    </div>
+    <div class="consent-row" style="margin-top:12px">
+      <button class="btn btn-sm" id="c-accept" type="button">Accept selected</button>
+      <button class="btn btn-sm btn-ghost" id="c-save" type="button">Save choice</button>
+      <button class="link-btn" id="c-reject" type="button">Reject all</button>
+    </div>
+  </div>
+</div>
+<script src="/assets/js/main.js?v=20261202-final" defer></script>
 </body>
 </html>

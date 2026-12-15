@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark light">
   <title>Accessibility Statement — DestroCorp</title>
-  <meta name="description" content="DestroCorp accessibility statement: WCAG 2.2 AA target, keyboard support, reduced-motion respect, and how to report barriers.">
+  <meta name="description" content="DestroCorp accessibility statement: WCAG 2.2 AA target for destrocorp.com, implemented measures, known limits and how to report a barrier.">
   <link rel="canonical" href="https://destrocorp.com/accessibility.html">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#12130f">
   <meta property="og:type" content="website"><meta property="og:site_name" content="DestroCorp">
   <meta property="og:title" content="Accessibility Statement — DestroCorp">
-  <meta property="og:description" content="WCAG 2.2 AA target, keyboard support, reduced-motion respect, and how to report barriers.">
+  <meta property="og:description" content="WCAG 2.2 AA target, implemented measures, known limitations and how to report a barrier.">
   <meta property="og:url" content="https://destrocorp.com/accessibility.html">
   <meta property="og:image" content="https://destrocorp.com/assets/img/og-cover.png">
   <meta property="og:image:alt" content="DestroCorp">
@@ -19,11 +19,12 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Accessibility Statement — DestroCorp">
-  <link rel="icon" type="image/png" href="assets/img/new-img.png">
-  <link rel="apple-touch-icon" href="assets/img/logo-512.png">
-  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="twitter:description" content="WCAG 2.2 AA target and how to report a barrier.">
+  <link rel="icon" type="image/png" href="/assets/img/new-img.png">
+  <link rel="apple-touch-icon" href="/assets/img/logo-512.png">
+  <link rel="manifest" href="/manifest.webmanifest">
   <script>if(localStorage.getItem('dc-theme')!=='light')document.documentElement.classList.add('dark');</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261202f">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261202f">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,20 +49,82 @@
 <main id="main"><div class="wrap prose">
   <p class="crumb"><a href="/">Home</a> › Accessibility</p>
   <h1 class="page-title">Accessibility statement</h1>
-  <p class="updated">Last updated: 24 September 2026</p>
-  <p>DestroCorp targets <strong>WCAG 2.2 AA</strong> across destrocorp.com and, progressively, its product sites. This site uses semantic HTML, a skip link, keyboard-operable controls, visible focus, sufficient colour contrast, and honours <code>prefers-reduced-motion</code>. Found a barrier? Use the <a href="contact.html">contact form</a> with the page URL and your assistive technology — we aim to fix critical barriers within 15 days.</p>
-</div></main>
-<footer class="site" role="contentinfo"><div class="wrap foot-grid">
-  <div class="foot-brand">
-    <a href="/" aria-label="DestroCorp home"><img src="assets/img/new-img.png" alt="DestroCorp" width="160" height="34" loading="lazy"></a>
-    <p>DestroCorp builds AuditScan and other focused software products.</p>
-  </div>
-  <div><h4>Studio</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="security.html">Security</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
-  <div><h4>Work</h4><ul><li><a href="/#services">Services</a></li><li><a href="/#work">Selected work</a></li><li><a href="brands/auditscan.html">AuditScan</a></li></ul></div>
-  <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="refunds.html">Refund &amp; Cancellation</a></li><li><a href="cookies.html">Cookie Policy</a></li><li><a href="#" data-open-consent>Cookie settings</a></li><li><a href="contact.html#dsr">Exercise data rights</a></li></ul></div>
+  <p class="updated">Last reviewed: 15 December 2026 · Applies to destrocorp.com</p>
+  <div class="notice"><strong>Our target:</strong> DestroCorp aims to make destrocorp.com usable by people with disabilities and to meet <strong>WCAG 2.2 Level AA</strong>. If you meet a barrier, report it through the <a href="/contact.html">contact form</a> with the page address and what happened. We acknowledge within 24 hours and aim to fix critical barriers within 15 days.</div>
 
-</div><div class="foot-base"><div class="wrap"><p>© <span data-year>2026</span> DestroCorp. All rights reserved.</p><nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><a href="contact.html">Contact</a></nav></div></div></footer>
-<div id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="consent-card"><h2>Your privacy, your call</h2><p>Essential-only by default. <a href="cookies.html">Cookie Policy</a></p><p id="c-dnt" hidden><strong>DNT/GPC detected</strong> — optional categories stay off.</p><div class="consent-row"><label><input type="checkbox" checked disabled> Necessary</label><label><input type="checkbox" id="c-pref"> Preferences</label><label><input type="checkbox" id="c-an"> Analytics</label><label><input type="checkbox" id="c-mkt" disabled> Marketing (never used)</label></div><div class="consent-row" style="margin-top:12px"><button class="btn btn-sm" id="c-accept" type="button">Accept selected</button><button class="btn btn-sm btn-ghost" id="c-save" type="button">Save choice</button><button class="link-btn" id="c-reject" type="button">Reject all</button></div></div></div>
-<script src="assets/js/main.js?v=20261202-final" defer></script>
+  <h2>What is in place</h2>
+  <ul>
+    <li><strong>Structure:</strong> every page uses real headings, landmarks and lists, with one main heading per page, a language attribute, descriptive page titles and a "Skip to content" link as the first focusable element.</li>
+    <li><strong>Keyboard access:</strong> navigation, the mobile menu, the theme toggle, the cookie preferences dialog and FAQ disclosures all work from the keyboard. Focus is visible on interactive elements and the mobile menu closes with the Escape key.</li>
+    <li><strong>Colour and contrast:</strong> the site offers a dark theme by default and an opt-in light theme. Text and interface colours are chosen for readable contrast in both themes; meaning is never carried by colour alone.</li>
+    <li><strong>Text and layout:</strong> text can be zoomed and the layout reflows down to mobile widths; content does not rely on horizontal scrolling for normal reading at 320 CSS pixels or at 200% zoom.</li>
+    <li><strong>Motion:</strong> the site avoids autoplaying video, carousels and flashing content. Animations are brief and are turned off when the operating system requests <code>prefers-reduced-motion</code>.</li>
+    <li><strong>Labels and names:</strong> icon-only buttons have accessible names, links describe their destination, and the consent dialog exposes labelled checkboxes and buttons.</li>
+    <li><strong>Plain language:</strong> policies are written in direct sentences, with tables for retention and storage details instead of dense legal prose alone.</li>
+  </ul>
+
+  <h2>Known limitations</h2>
+  <ul>
+    <li><strong>Contact form:</strong> the contact form is hosted by Google Forms, a third-party service whose interface and accessibility we do not control. We link to it rather than embedding it, so nothing from Google loads on this site unless you open the link. If the form is a barrier, you may ask a person you trust to submit it on your behalf with your preferred contact method; we will then agree an accessible way to continue the conversation with you.</li>
+    <li><strong>Product applications:</strong> AuditScan's dashboard (app.auditscan.sh) and triage board (triage.auditscan.sh) are separate web applications. They are not claimed to conform to WCAG 2.2 AA yet; this statement covers the marketing and policy pages on destrocorp.com. We address accessibility issues in those products as they are reported and improved.</li>
+    <li><strong>No formal audit claim:</strong> this statement describes our own design and testing. We have not commissioned an independent accessibility audit or certification, and we do not claim one.</li>
+    <li><strong>Third-party documents and links:</strong> linked sites such as auditscan.sh, GitHub and Razorpay have their own accessibility practices and policies.</li>
+  </ul>
+
+  <h2>How we check</h2>
+  <p>We review pages on each content change for heading order, keyboard operation, focus visibility, contrast in both themes, zoom and reflow behaviour, and reduced-motion behaviour. When we add a component, we test it with a keyboard and a screen-reader pass on common desktop and mobile browsers before publishing.</p>
+
+  <h2>Reporting a barrier</h2>
+  <p>Use the <a href="/contact.html">contact form</a> and mark your message <em>Accessibility</em>. Please include:</p>
+  <ul>
+    <li>the page address or feature where the problem occurred;</li>
+    <li>what you were trying to do and what happened instead;</li>
+    <li>your browser, device and assistive technology if you use one;</li>
+    <li>how we can follow up with you (the email you enter in the form).</li>
+  </ul>
+  <p>We acknowledge reports within 24 hours. We aim to fix critical barriers within 15 days, and for non-critical issues we give a plan and expected date. If a fix needs more time, we say so and offer an alternative way to access the information or service in the meantime.</p>
+
+  <h2>Enforcement and related pages</h2>
+  <p>If you are not satisfied with our response, ask for your report to be handled as a grievance; the Grievance Officer responds within 15 days under the IT Rules 2021. You also retain any rights available to you under applicable disability and equality laws. Related pages: <a href="/privacy.html">Privacy Policy</a>, <a href="/terms.html">Terms &amp; Conditions</a>, <a href="/contact.html">Contact</a> and <a href="/security.html">Security</a>.</p>
+</div></main>
+<footer class="footer site" role="contentinfo">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand-logo" href="/" aria-label="DestroCorp home">
+          <img class="logo-dark" src="/assets/img/new-img.png" alt="DestroCorp" width="190" height="38" loading="lazy">
+          <img class="logo-light" src="/assets/img/logo.svg" alt="DestroCorp" width="190" height="38" loading="lazy" aria-hidden="true">
+        </a>
+        <p>Product engineering and security studio. We build web software and audit the code behind it.</p>
+      </div>
+      <div><h4>Studio</h4><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/security.html">Security</a></li><li><a href="/accessibility.html" aria-current="page">Accessibility</a></li></ul></div>
+      <div><h4>Work</h4><ul><li><a href="/#services">Services</a></li><li><a href="/#work">Selected work</a></li><li><a href="/brands/auditscan.html">AuditScan</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms &amp; Conditions</a></li><li><a href="/refunds.html">Refund &amp; Cancellation</a></li><li><a href="/cookies.html">Cookie Policy</a></li><li><a href="#" data-open-consent>Cookie settings</a></li><li><a href="/contact.html#dsr">Exercise data rights</a></li></ul></div>
+    </div>
+    <div class="foot-base"><div class="wrap">
+      <p>© <span data-year>2026</span> DestroCorp. All rights reserved.</p>
+      <nav aria-label="Legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><a href="/contact.html">Contact</a></nav>
+    </div></div>
+  </div>
+</footer>
+<div id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="consent-card">
+    <h2>Cookie preferences</h2>
+    <p>This site stores your theme choice and consent decision on your device. Optional analytics stay off unless you opt in. No ads and no cross-site tracking. <a href="/cookies.html">Cookie Policy</a> · <a href="/privacy.html">Privacy Policy</a></p>
+    <p id="c-dnt" hidden><strong>Do-Not-Track or Global Privacy Control detected</strong> - analytics and marketing stay off.</p>
+    <div class="consent-row">
+      <label><input type="checkbox" checked disabled> Necessary</label>
+      <label><input type="checkbox" id="c-pref"> Preferences</label>
+      <label><input type="checkbox" id="c-an"> Analytics (opt-in)</label>
+      <label><input type="checkbox" id="c-mkt" disabled> Marketing (not used)</label>
+    </div>
+    <div class="consent-row" style="margin-top:12px">
+      <button class="btn btn-sm" id="c-accept" type="button">Accept selected</button>
+      <button class="btn btn-sm btn-ghost" id="c-save" type="button">Save choice</button>
+      <button class="link-btn" id="c-reject" type="button">Reject all</button>
+    </div>
+  </div>
+</div>
+<script src="/assets/js/main.js?v=20261202-final" defer></script>
 </body>
 </html>
